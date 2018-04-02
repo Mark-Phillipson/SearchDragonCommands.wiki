@@ -1,6 +1,9 @@
 Welcome to the SearchDragonCommands wiki!
 
-Screenshot:
+Screenshots:
+
+My Dragon Commands
+[Larger Image](https://raw.githubusercontent.com/Mark-Phillipson/SearchDragonCommands/master/Images/MyCommandsinDragon.png)
 
 ![Screenshot](https://github.com/Mark-Phillipson/SearchDragonCommands/blob/master/Images/MyCommandsinDragon.png)
 
